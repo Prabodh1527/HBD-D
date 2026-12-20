@@ -37,7 +37,7 @@ export const siteContent = {
     // Filename inside `public/music/`
     filename: 'our-song.mp3',
     label: 'Our Song',
-    volume: 0.45,
+    volume: 0.25,
   },
 
   pagesMeta: [
