@@ -11,7 +11,7 @@ import { siteContent } from '../data/content';
  * - Gracefully falls back to a soft ambient harmonic pad when no local file exists yet.
  */
 export default function MusicControl() {
-  const { filename, label, volume: targetVolume = 0.45 } = siteContent.music;
+  const { filename, label, volume: targetVolume = 0.15 } = siteContent.music;
   const audioRef = useRef(null);
   const fadeTimerRef = useRef(null);
   const synthRef = useRef(null);
@@ -32,7 +32,7 @@ export default function MusicControl() {
     if (!synthRef.current) return;
     const { ctx, master } = synthRef.current;
     try {
-      master.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.25);
+      master.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.15);
       setTimeout(() => {
         ctx.close().catch(() => {});
       }, 600);
