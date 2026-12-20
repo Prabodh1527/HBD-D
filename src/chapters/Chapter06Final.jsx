@@ -150,7 +150,7 @@ export default function Chapter06Final({ onRestart, onTriggerBurst }) {
                 className="ch6-video-section"
                 aria-label="Video 01 birthday surprise"
               >
-                <p className="eyebrow ch6-video-label">VIDEO-01</p>
+                <p className="eyebrow ch6-video-label">PLEASE PUT ON YOUR EARPHONES FOR BEST EXPERIENCE</p>
 
                 <iframe
                   className="ch6-surprise-video"
