@@ -1,0 +1,36 @@
+:root {
+  /* Palette — Deep Burgundy, Dark Plum, Midnight Black, Muted Rose, Champagne Gold, Warm Ivory */
+  --bg-midnight: #090507;
+  --bg-burgundy: #1b0a11;
+  --bg-burgundy-rich: #2b0f1a;
+  --bg-plum: #21101d;
+  --bg-plum-soft: #31172a;
+
+  --rose-muted: #b87c84;
+  --rose-dust: #d1a0a7;
+  --gold-champagne: #d7b885;
+  --gold-bright: #ebd2a7;
+  --gold-dim: rgba(215, 184, 133, 0.28);
+  --gold-hairline: rgba(215, 184, 133, 0.16);
+
+  --ivory: #f4ede2;
+  --ivory-soft: #e6dac8;
+  --ivory-muted: rgba(244, 237, 226, 0.72);
+  --ivory-subtle: rgba(244, 237, 226, 0.45);
+  --ink-paper: #26161b;
+  --ink-paper-soft: #4d353c;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hand: 'Caveat', cursive;
+
+  /* Shadows & Radii */
+  --shadow-editorial: 0 28px 70px rgba(4, 1, 3, 0.72);
+  --shadow-paper: 0 24px 60px rgba(5, 2, 4, 0.55), 0 4px 16px rgba(5, 2, 4, 0.35);
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout */
+  --hud-top: 64px;
+  --hud-bottom: 68px;
+}

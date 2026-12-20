@@ -1,0 +1,1213 @@
+/* ==========================================================================
+   CHAPTER 01 — THE GRAND ENTRANCE
+   ========================================================================== */
+.ch1-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.ch1-orbital {
+  position: absolute;
+  width: min(82vw, 540px);
+  height: min(82vw, 540px);
+  pointer-events: none;
+  opacity: 0.42;
+}
+
+.ch1-orbital-ring {
+  transform-origin: center;
+  animation: slowOrbit 42s linear infinite;
+}
+
+.ch1-orbital-ring--reverse {
+  transform-origin: center;
+  animation: slowOrbitReverse 58s linear infinite;
+}
+
+@keyframes slowOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slowOrbitReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.ch1-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ch1-rule {
+  width: 56px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-champagne), transparent);
+  margin-bottom: 24px;
+}
+
+.ch1-prelude {
+  font-family: var(--font-sans);
+  font-size: clamp(0.84rem, 2.2vw, 0.98rem);
+  font-weight: 300;
+  letter-spacing: 0.14em;
+  color: var(--ivory-muted);
+  margin-bottom: 22px;
+}
+
+.ch1-dedication {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 8vw, 5.4rem);
+  font-weight: 400;
+  line-height: 1.04;
+  color: var(--ivory);
+  margin-bottom: 20px;
+}
+
+.ch1-name {
+  display: inline-block;
+  font-style: italic;
+  color: var(--gold-bright);
+  text-shadow: 0 0 34px rgba(215, 184, 133, 0.25);
+}
+
+.ch1-subtitle {
+  max-width: 420px;
+  font-size: clamp(0.85rem, 2vw, 0.96rem);
+  line-height: 1.7;
+  color: var(--ivory-subtle);
+  margin-bottom: 36px;
+}
+
+.ch1-music-hint {
+  margin-top: 22px;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: rgba(244, 237, 226, 0.36);
+}
+
+/* ==========================================================================
+   CHAPTER 02 — TODAY IS YOURS
+   ========================================================================== */
+.ch2-wrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ch2-header {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.ch2-headline {
+  font-size: clamp(1.9rem, 5.2vw, 3.35rem);
+  margin-top: 6px;
+}
+
+.ch2-wishes {
+  margin-top: 6px;
+  font-family: var(--font-hand);
+  font-size: clamp(1.2rem, 3vw, 1.55rem);
+  color: var(--rose-dust);
+}
+
+.ch2-stage-scroll {
+  flex: 1;
+  min-height: 0;
+  padding: 6px 2px 12px;
+}
+
+.ch2-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  gap: clamp(22px, 4vw, 52px);
+  align-items: center;
+}
+
+.ch2-photos-cluster {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 360px;
+  padding: 16px 8px;
+  transform: translateY(-50px);
+}
+
+.ch2-polaroid {
+  width: clamp(165px, 22vw, 235px);
+  padding: 10px 10px 28px;
+  background: #f5eee2;
+  color: var(--ink-paper);
+  box-shadow: 0 22px 48px rgba(4, 1, 3, 0.6);
+  border: 1px solid rgba(215, 184, 133, 0.25);
+  transition: transform 0.6s var(--ease-luxury), z-index 0.2s;
+}
+
+.ch2-polaroid--back {
+  transform: rotate(-7deg) translate(-22px, -18px);
+  z-index: 1;
+}
+
+.ch2-polaroid--front {
+  transform: rotate(5deg) translate(22px, 26px);
+  z-index: 2;
+  margin-left: -48px;
+}
+
+@media (hover: hover) {
+  .ch2-polaroid--back:hover {
+    transform: rotate(-3deg) translate(-26px, -24px) scale(1.03);
+    z-index: 4;
+  }
+
+  .ch2-polaroid--front:hover {
+    transform: rotate(2deg) translate(24px, 18px) scale(1.03);
+    z-index: 4;
+  }
+}
+
+.ch2-polaroid-caption {
+  margin-top: 10px;
+  font-family: var(--font-hand);
+  font-size: 1.02rem;
+  line-height: 1.25;
+  color: var(--ink-paper);
+}
+
+.ch2-polaroid-date {
+  margin-top: 2px;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-paper-soft);
+  opacity: 0.72;
+}
+
+.ch2-letter {
+  position: relative;
+  padding: clamp(24px, 4vw, 42px) clamp(22px, 4vw, 44px);
+  border-radius: 4px;
+}
+
+.ch2-wax-seal {
+  position: absolute;
+  top: -15px;
+  right: 26px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, #8c2f45 0%, #521523 65%, #340b15 100%);
+  border: 1px solid rgba(235, 210, 167, 0.45);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45), inset 0 2px 5px rgba(255, 220, 220, 0.2);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--gold-bright);
+  z-index: 2;
+}
+
+.ch2-letter-date {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-paper-soft);
+  opacity: 0.75;
+  margin-bottom: 14px;
+}
+
+.ch2-letter-salutation {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.3rem, 2.5vw, 1.55rem);
+  color: var(--ink-paper);
+  margin-bottom: 16px;
+}
+
+.ch2-letter-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: clamp(0.89rem, 1.8vw, 0.97rem);
+  line-height: 1.78;
+  color: #362228;
+  white-space: pre-line;
+
+  /* Independent letter scrollbar */
+  max-height: min(48vh, 440px);
+  overflow-y: auto;
+  padding-right: 12px;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #a78b65 transparent;
+}
+
+.ch2-letter-body::-webkit-scrollbar {
+  width: 5px;
+}
+
+.ch2-letter-body::-webkit-scrollbar-thumb {
+  background: #a78b65;
+  border-radius: 10px;
+}
+
+.ch2-letter-footer {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(38, 22, 27, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.ch2-signoff {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--ink-paper-soft);
+}
+
+.ch2-signature {
+  font-family: var(--font-hand);
+  font-size: 1.75rem;
+  color: #5d1b2b;
+  margin-top: 2px;
+}
+
+.ch2-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+@media (max-width: 860px) {
+  .ch2-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ch2-photos-cluster {
+    min-height: 230px;
+    padding: 8px 0;
+  }
+
+  .ch2-polaroid {
+    width: clamp(138px, 39vw, 178px);
+    padding: 8px 8px 20px;
+  }
+
+  .ch2-polaroid--back {
+    transform: rotate(-6deg) translate(-10px, -6px);
+  }
+
+  .ch2-polaroid--front {
+    transform: rotate(5deg) translate(12px, 14px);
+    margin-left: -34px;
+  }
+}
+
+/* ==========================================================================
+   CHAPTER 03 — OUR LITTLE UNIVERSE (EDITORIAL GALLERY)
+   ========================================================================== */
+.ch3-wrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ch3-header {
+  text-align: center;
+  flex-shrink: 0;
+  margin-bottom: 10px;
+}
+
+.ch3-headline {
+  font-size: clamp(1.85rem, 4.8vw, 3rem);
+  margin-top: 4px;
+}
+
+.ch3-intro {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1rem, 2.4vw, 1.28rem);
+  color: var(--ivory-muted);
+}
+
+.ch3-hint {
+  margin-top: 4px;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-champagne);
+  opacity: 0.72;
+}
+
+.ch3-gallery-scroll {
+  flex: 1;
+  min-height: 0;
+  padding: 14px 4px 18px;
+}
+
+.ch3-constellation-board {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(18px, 3.2vw, 36px) clamp(16px, 3vw, 38px);
+  padding: 12px 6px 26px;
+}
+
+.ch3-frame-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  width: clamp(144px, 20vw, 210px);
+  transform: rotate(var(--tilt, 0deg)) translateY(var(--offset-y, 0px));
+  transition: transform 0.55s var(--ease-luxury), filter 0.4s ease;
+}
+
+.ch3-frame-btn.is-landscape {
+  width: clamp(170px, 24vw, 248px);
+}
+
+.ch3-frame-card {
+  padding: 9px 9px 22px;
+  background: linear-gradient(175deg, #f7f0e5 0%, #eadec9 100%);
+  color: var(--ink-paper);
+  box-shadow: 0 18px 42px rgba(4, 1, 3, 0.56);
+  border: 1px solid rgba(215, 184, 133, 0.28);
+  transition: box-shadow 0.45s ease;
+}
+
+@media (hover: hover) {
+  .ch3-frame-btn:hover {
+    transform: rotate(0deg) translateY(-8px) scale(1.045);
+    z-index: 6;
+  }
+
+  .ch3-frame-btn:hover .ch3-frame-card {
+    box-shadow: 0 26px 56px rgba(0, 0, 0, 0.72), 0 0 24px rgba(215, 184, 133, 0.18);
+  }
+}
+
+.ch3-frame-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 0.6rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #6b5258;
+}
+
+.ch3-frame-caption {
+  margin-top: 9px;
+  font-family: var(--font-hand);
+  font-size: 0.98rem;
+  line-height: 1.2;
+  color: var(--ink-paper);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ch3-footer-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+@media (max-width: 640px) {
+  .ch3-constellation-board {
+    gap: 20px 14px;
+    padding-top: 6px;
+  }
+
+  .ch3-frame-btn {
+    width: calc(46% - 4px);
+  }
+
+  .ch3-frame-btn.is-landscape {
+    width: 78%;
+  }
+}
+
+/* Lightbox */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: rgba(7, 3, 5, 0.92);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(16px, 4vw, 42px);
+}
+
+.lightbox-shell {
+  position: relative;
+  width: 100%;
+  max-width: 960px;
+  max-height: 90dvh;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(18px, 3.5vw, 38px);
+  align-items: center;
+  background: linear-gradient(155deg, rgba(31, 13, 21, 0.94), rgba(14, 6, 10, 0.98));
+  border: 1px solid rgba(215, 184, 133, 0.25);
+  border-radius: 8px;
+  padding: clamp(18px, 3vw, 32px);
+  box-shadow: 0 36px 90px rgba(0, 0, 0, 0.8);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(215, 184, 133, 0.3);
+  background: rgba(15, 6, 10, 0.78);
+  color: var(--ivory);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 3;
+  transition: all 0.3s ease;
+}
+
+.lightbox-close:hover {
+  border-color: var(--gold-bright);
+  color: var(--gold-bright);
+  transform: rotate(90deg);
+}
+
+.lightbox-media {
+  padding: 10px;
+  background: #f5eee3;
+  border-radius: 2px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 60dvh;
+  overflow-y: auto;
+}
+
+.lightbox-counter {
+  font-size: 0.68rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-champagne);
+}
+
+.lightbox-caption {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  line-height: 1.15;
+  color: var(--ivory);
+}
+
+.lightbox-date {
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  color: var(--rose-dust);
+}
+
+.lightbox-description {
+  font-size: 0.93rem;
+  line-height: 1.75;
+  color: var(--ivory-muted);
+  white-space: pre-line;
+}
+
+.lightbox-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+@media (max-width: 780px) {
+  .lightbox-shell {
+    grid-template-columns: 1fr;
+    max-height: 88dvh;
+    overflow-y: auto;
+    padding: 46px 18px 20px;
+  }
+}
+
+/* ==========================================================================
+   CHAPTER 04 — FIFTEEN LITTLE TRUTHS
+   ========================================================================== */
+.ch4-wrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ch4-header {
+  text-align: center;
+  flex-shrink: 0;
+  margin-bottom: 10px;
+}
+
+.ch4-headline {
+  font-size: clamp(1.85rem, 4.8vw, 3.05rem);
+  margin-top: 4px;
+}
+
+.ch4-subrow {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.84rem;
+  color: var(--ivory-muted);
+}
+
+.ch4-progress-badge {
+  padding: 3px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(215, 184, 133, 0.3);
+  color: var(--gold-bright);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ch4-stage-scroll {
+  flex: 1;
+  min-height: 0;
+  padding: 10px 4px 16px;
+}
+
+.ch4-constellation {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(14px, 2.8vw, 28px) clamp(16px, 3.4vw, 34px);
+  padding: 14px 8px 22px;
+  perspective: 1100px;
+}
+
+.truth-node {
+  position: relative;
+  width: clamp(86px, 14vw, 118px);
+  height: clamp(86px, 14vw, 118px);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transform: translateY(var(--arc-y, 0px));
+}
+
+.truth-node-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.75s var(--ease-luxury);
+}
+
+.truth-node.is-opened .truth-node-inner {
+  transform: rotateY(180deg);
+}
+
+.truth-face {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+}
+
+.truth-face--front {
+  background: radial-gradient(circle at 30% 25%, rgba(61, 24, 42, 0.92), rgba(19, 8, 14, 0.96));
+  border: 1px solid rgba(215, 184, 133, 0.34);
+  box-shadow: 0 14px 32px rgba(4, 1, 3, 0.55), inset 0 0 18px rgba(215, 184, 133, 0.08);
+}
+
+.truth-node:hover .truth-face--front {
+  border-color: var(--gold-bright);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.65), 0 0 24px rgba(215, 184, 133, 0.24);
+}
+
+.truth-face--back {
+  transform: rotateY(180deg);
+  background: radial-gradient(circle at 30% 25%, rgba(215, 184, 133, 0.22), rgba(34, 14, 24, 0.95));
+  border: 1px solid rgba(235, 210, 167, 0.65);
+  box-shadow: 0 0 26px rgba(215, 184, 133, 0.22);
+}
+
+.truth-roman {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.4rem, 2.8vw, 1.85rem);
+  color: var(--gold-bright);
+  line-height: 1;
+}
+
+.truth-glyph {
+  font-size: 0.62rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ivory-subtle);
+  margin-top: 6px;
+}
+
+.truth-opened-cue {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.85rem;
+  color: var(--gold-bright);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.truth-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: rgba(7, 3, 5, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  perspective: 1200px;
+}
+
+.truth-modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  padding: clamp(28px, 5vw, 44px) clamp(24px, 4.5vw, 40px);
+  border-radius: 10px;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(215, 184, 133, 0.12), transparent 55%),
+    linear-gradient(160deg, #27101c 0%, #14070d 100%);
+  border: 1px solid rgba(215, 184, 133, 0.42);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.78), 0 0 40px rgba(215, 184, 133, 0.08);
+  text-align: center;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.truth-modal-roman {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 2.3rem;
+  color: var(--gold-bright);
+}
+
+.truth-modal-title {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  color: var(--ivory);
+}
+
+.truth-modal-divider {
+  width: 48px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-champagne), transparent);
+  margin: 18px auto;
+}
+
+.truth-modal-text {
+  font-size: clamp(0.95rem, 2.2vw, 1.05rem);
+  line-height: 1.8;
+  color: var(--ivory-muted);
+  white-space: pre-line;
+}
+.truth-modal-text p {
+  margin: 0 0 14px;
+}
+
+.truth-modal-text p:last-child {
+  margin-bottom: 0;
+}
+
+.truth-modal-actions {
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* ==========================================================================
+   CHAPTER 05 — LETTERS I WANT YOU TO KEEP
+   ========================================================================== */
+.ch5-wrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ch5-header {
+  text-align: center;
+  flex-shrink: 0;
+  margin-bottom: 12px;
+}
+
+.ch5-headline {
+  font-size: clamp(1.85rem, 4.8vw, 3.05rem);
+  margin-top: 4px;
+}
+
+.ch5-subtitle {
+  max-width: 580px;
+  margin: 8px auto 0;
+  font-size: clamp(0.84rem, 2vw, 0.94rem);
+  line-height: 1.65;
+  color: var(--ivory-muted);
+}
+
+.ch5-scroll {
+  flex: 1;
+  min-height: 0;
+  padding: 10px 4px 16px;
+}
+
+.ch5-envelopes-grid {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(16px, 2.8vw, 26px);
+  padding: 10px 4px 20px;
+}
+
+.envelope-card {
+  position: relative;
+  width: clamp(270px, 31vw, 315px);
+  min-height: 192px;
+  border: 1px solid rgba(215, 184, 133, 0.34);
+  border-radius: 6px;
+  background:
+    radial-gradient(circle at 80% 15%, rgba(215, 184, 133, 0.1), transparent 55%),
+    linear-gradient(155deg, #2b111c 0%, #190910 100%);
+  padding: 26px 22px 22px;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  perspective: 900px;
+  box-shadow: 0 20px 44px rgba(4, 1, 3, 0.56);
+  transition: transform 0.45s var(--ease-luxury), border-color 0.35s ease, box-shadow 0.45s ease;
+}
+
+.envelope-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(235, 210, 167, 0.72);
+  box-shadow: 0 26px 56px rgba(0, 0, 0, 0.72), 0 0 24px rgba(215, 184, 133, 0.15);
+}
+
+.envelope-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 76px;
+  background: linear-gradient(180deg, rgba(62, 22, 38, 0.85), rgba(34, 12, 22, 0.92));
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  border-top: 1px solid rgba(215, 184, 133, 0.32);
+  transform-origin: top center;
+  transition: transform 0.65s var(--ease-luxury);
+  z-index: 2;
+}
+
+.envelope-card.is-opening .envelope-flap {
+  transform: rotateX(165deg);
+}
+
+.envelope-seal {
+  position: absolute;
+  top: 52px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #9a3349, #541524 72%);
+  border: 1px solid rgba(235, 210, 167, 0.55);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+  display: grid;
+  place-items: center;
+  color: var(--gold-bright);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.85rem;
+  z-index: 3;
+  transition: transform 0.45s var(--ease-luxury), opacity 0.35s ease;
+}
+
+.envelope-card.is-opening .envelope-seal {
+  transform: translateX(-50%) scale(1.25);
+  opacity: 0;
+}
+
+.envelope-body {
+  position: relative;
+  z-index: 1;
+  margin-top: 58px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.envelope-num {
+  font-size: 0.65rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold-champagne);
+}
+
+.envelope-theme {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.18;
+  color: var(--ivory);
+}
+
+.envelope-sub {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--ivory-subtle);
+}
+
+.envelope-cta-row {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+/* Dedicated Letter Reading Experience */
+.letter-reader-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 75;
+  background: radial-gradient(circle at 50% 25%, rgba(34, 13, 22, 0.94), rgba(6, 2, 4, 0.98));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(16px, 3.5vw, 34px);
+}
+
+.letter-reader-topbar {
+  width: 100%;
+  max-width: 740px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  flex-shrink: 0;
+}
+
+.letter-reader-scroll {
+  width: 100%;
+  max-width: 740px;
+  flex: 1;
+  min-height: 0;
+  border-radius: 6px;
+}
+
+.letter-sheet {
+  padding: clamp(28px, 5vw, 56px) clamp(22px, 5vw, 54px);
+  border-radius: 6px;
+  min-height: 100%;
+}
+
+.letter-sheet-eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #7c5660;
+}
+
+.letter-sheet-title {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 4.5vw, 2.6rem);
+  line-height: 1.12;
+  color: var(--ink-paper);
+}
+
+.letter-sheet-rule {
+  width: 56px;
+  height: 1px;
+  background: rgba(93, 27, 43, 0.28);
+  margin: 18px 0 24px;
+}
+
+.letter-sheet-greeting {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  color: var(--ink-paper);
+  margin-bottom: 18px;
+}
+
+.letter-sheet-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.letter-sheet-paragraph {
+  font-size: clamp(0.95rem, 2.2vw, 1.04rem);
+  line-height: 1.88;
+  color: #311d23;
+  white-space: pre-line;
+}
+
+.letter-sheet-closing {
+  margin-top: 34px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(38, 22, 27, 0.14);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+/* ==========================================================================
+   CHAPTER 06 — THE FINAL SURPRISE
+   ========================================================================== */
+.ch6-wrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ch6-scroll {
+  flex: 1;
+  min-height: 0;
+  padding: 6px 4px 20px;
+}
+
+.ch6-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 16px;
+}
+
+.ch6-headline {
+  font-size: clamp(2.35rem, 7vw, 4.6rem);
+  margin-top: 8px;
+  color: var(--ivory);
+  text-shadow: 0 0 38px rgba(215, 184, 133, 0.24);
+}
+
+.ch6-dedication {
+  max-width: 620px;
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: clamp(0.92rem, 2.2vw, 1.02rem);
+  line-height: 1.82;
+  color: var(--ivory-muted);
+  white-space: pre-line;
+}
+
+.ch6-photos-row {
+  margin-top: 26px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(14px, 3vw, 28px);
+  flex-wrap: wrap;
+}
+
+.ch6-photo-frame {
+  width: clamp(150px, 24vw, 215px);
+  padding: 9px 9px 22px;
+  background: #f5eee2;
+  color: var(--ink-paper);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.65);
+  border: 1px solid rgba(215, 184, 133, 0.3);
+}
+
+.ch6-photo-frame:first-child {
+  transform: rotate(-3.5deg);
+}
+
+.ch6-photo-frame:last-child {
+  transform: rotate(3.5deg);
+}
+
+.ch6-photo-caption {
+  margin-top: 9px;
+  font-family: var(--font-hand);
+  font-size: 1rem;
+  color: var(--ink-paper);
+}
+
+.ch6-wish {
+  max-width: 580px;
+  margin-top: 24px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.28rem, 3.2vw, 1.72rem);
+  line-height: 1.45;
+  color: var(--gold-bright);
+}
+
+.ch6-secret-trigger {
+  margin-top: 26px;
+}
+
+.ch6-secret-card {
+  width: 100%;
+  max-width: 640px;
+  margin-top: 26px;
+  padding: clamp(26px, 4.5vw, 42px) clamp(22px, 4.5vw, 40px);
+  border-radius: 8px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(235, 210, 167, 0.16), transparent 60%),
+    linear-gradient(165deg, rgba(35, 14, 24, 0.92), rgba(14, 5, 9, 0.96));
+  border: 1px solid rgba(235, 210, 167, 0.5);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72), 0 0 46px rgba(215, 184, 133, 0.14);
+}
+
+.ch6-secret-title {
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  color: var(--gold-bright);
+}
+
+.ch6-secret-paragraphs {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: clamp(0.95rem, 2.2vw, 1.03rem);
+  line-height: 1.85;
+  color: var(--ivory);
+  white-space: pre-line;
+}
+
+.ch6-secret-signature {
+  margin-top: 22px;
+  font-family: var(--font-hand);
+  font-size: 1.7rem;
+  color: var(--rose-dust);
+}
+
+.ch6-replay-btn {
+  margin-top: 22px;
+}
+
+
+.ch6-reveal-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+  margin-top: 26px;
+}
+
+.ch6-video-section {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ch6-video-label {
+  margin-bottom: 14px;
+  color: var(--gold-bright);
+}
+
+.ch6-surprise-video {
+  display: block;
+  width: 100%;
+  max-height: 65vh;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #090407;
+  border: 1px solid rgba(235, 210, 167, 0.5);
+  border-radius: 8px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65);
+}
+
+.ch6-reveal-content .ch6-secret-card {
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .ch6-surprise-video {
+    max-height: 45vh;
+  }
+}

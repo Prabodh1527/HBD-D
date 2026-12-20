@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+public/photos/video-01.mp4
