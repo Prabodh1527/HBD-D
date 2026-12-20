@@ -152,19 +152,13 @@ export default function Chapter06Final({ onRestart, onTriggerBurst }) {
               >
                 <p className="eyebrow ch6-video-label">VIDEO-01</p>
 
-                <video
+                <iframe
                   className="ch6-surprise-video"
-                  controls
-                  autoPlay
-                  playsInline
-                  preload="metadata"
-                >
-                  <source
-                    src="/photos/video-01.mp4"
-                    type="video/mp4"
-                  />
-                  Your browser does not support video playback.
-                </video>
+                  src="https://www.youtube.com/embed/gA8KYVGsHUs"
+                  title="One last thing..."
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
               </section>
 
               <div
